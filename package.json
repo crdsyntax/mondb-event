@@ -1,5 +1,5 @@
 {
-  "name": "mondb-event",
+  "name": "@crdsyntax/mondb-event",
   "private": false,
   "version": "1.1.0",
   "bin": {
